@@ -29,7 +29,7 @@ This exercise connects low-level C programming with core **Computer Science** co
 ### Input
 
 ```text
-E:\RT\tamrin\18-main\x64\Debug>18-main.exe inspect events.bin
+x64\Debug>18-main.exe inspect events.bin
 ```
 
 ### OutPut
