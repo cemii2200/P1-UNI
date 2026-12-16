@@ -30,8 +30,9 @@ This exercise connects low-level C programming with core **Computer Science** co
 
 ```text
 E:\RT\tamrin\18-main\x64\Debug>18-main.exe inspect events.bin
+```
 
-
-### OutPu
+### OutPut
 ```
 #1 @0x0 severity=0 length=14#2 @0x1A severity=1 length=25#3 @0x3F severity=2 length=25Log file inspection completed success
+```
